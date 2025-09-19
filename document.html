@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation - Bicara Project</title>
+  <link rel="stylesheet" href="document.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="images/logo.png" alt="Logo" />
+      <span>Bicara Project</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sp.html">Services & Products</a></li>
+      <li><a href="experts.html">Experts</a></li>
+      <li>
+        <a href="document.html" class="active">Document</a>
+        <ul class="submenu">
+          <li><a href="document.html">Document 1</a></li>
+          <li><a href="document2.html">Document 2</a></li>
+        </ul>
+    </li>
+    </ul>
+  </nav>
+
+  <section class="page page1">
+    <div class="doc-header">
+      <h2>DOCUMENTATION</h2>
+    </div>
+
+    <div class="doc-gallery">
+      <div class="doc-item"><img src="images/polisi/1.png" alt="doc1"></div>
+      <div class="doc-item"><img src="images/polisi/3.png" alt="doc2"></div>
+      <div class="doc-item"><img src="images/polisi/5.png" alt="doc3"></div>
+      <div class="doc-item"><img src="images/polisi/7.png" alt="doc4"></div>
+      <div class="doc-item"><img src="images/polisi/2.png" alt="doc6"></div>
+      <div class="doc-item"><img src="images/polisi/4.png" alt="doc7"></div>
+      <div class="doc-item"><img src="images/polisi/6.png" alt="doc8"></div>
+      <div class="doc-item"><img src="images/polisi/8.png" alt="doc5"></div>
+    </div>
+
+    <footer class="doc-footer">
+      <p>Perguruan Tinggi Ilmu Kepolisian</p>
+    </footer>
+  </section>
+
+  <section class="page page2">
+    <div class="doc-header">
+      <h2>DOCUMENTATION</h2>
+    </div>
+
+    <div class="doc-gallery">
+      <div class="doc-item"><img src="images/dpr/1.png" alt="doc1"></div>
+      <div class="doc-item"><img src="images/dpr/2.png" alt="doc2"></div>
+      <div class="doc-item"><img src="images/dpr/3.png" alt="doc3"></div>
+      <div class="doc-item"><img src="images/dpr/4.png" alt="doc4"></div>
+      <div class="doc-item"><img src="images/dpr/5.png" alt="doc5"></div>
+      <div class="doc-item"><img src="images/dpr/6.png" alt="doc6"></div>
+      <div class="doc-item"><img src="images/dpr/7.png" alt="doc7"></div>
+      <div class="doc-item"><img src="images/dpr/8.png" alt="doc8"></div>
+    </div>
+
+    <footer class="doc-footer">
+      <p>Sekretariat Jenderal Dewan Perwakilan Rakyat Republik Indonesia</p>
+    </footer>
+  </section>
+
+  <section class="page page3">
+    <div class="doc-header">
+      <h2>DOCUMENTATION</h2>
+    </div>
+
+    <div class="doc-gallery">
+      <div class="doc-item"><img src="images/bpjs/1.png" alt="doc1"></div>
+      <div class="doc-item"><img src="images/bpjs/2.png" alt="doc2"></div>
+      <div class="doc-item"><img src="images/bpjs/3.png" alt="doc3"></div>
+      <div class="doc-item"><img src="images/bpjs/4.png" alt="doc4"></div>
+      <div class="doc-item"><img src="images/bpjs/5.png" alt="doc5"></div>
+      <div class="doc-item"><img src="images/bpjs/6.png" alt="doc6"></div>
+      <div class="doc-item"><img src="images/bpjs/7.png" alt="doc7"></div>
+      <div class="doc-item"><img src="images/bpjs/8.png" alt="doc8"></div>
+    </div>
+
+    <footer class="doc-footer">
+      <p>BPJS Kesehatan</p>
+    </footer>
+  </section>
+
+  <section class="page page4">
+    <div class="doc-header">
+      <h2>DOCUMENTATION</h2>
+    </div>
+
+    <div class="doc-gallery">
+      <div class="doc-item"><img src="images/paa/1.png" alt="doc1"></div>
+      <div class="doc-item"><img src="images/paa/2.png" alt="doc2"></div>
+      <div class="doc-item"><img src="images/paa/3.png" alt="doc3"></div>
+      <div class="doc-item"><img src="images/paa/4.png" alt="doc4"></div>
+      <div class="doc-item"><img src="images/paa/5.png" alt="doc5"></div>
+      <div class="doc-item"><img src="images/paa/6.png" alt="doc6"></div>
+      <div class="doc-item"><img src="images/paa/7.png" alt="doc7"></div>
+      <div class="doc-item"><img src="images/paa/8.png" alt="doc8"></div>
+    </div>
+
+    <footer class="doc-footer">
+      <p>Pusat Analisis Anggaran dan Akuntabilitas Keuangan Negara</p>
+    </footer>
+  </section>
+
+</body>
+</html>
+
+<script>
+  document.querySelectorAll('.nav-links > li > a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const submenu = this.nextElementSibling;
+    if(submenu && submenu.classList.contains('submenu')) {
+      e.preventDefault(); // cegah langsung pindah halaman
+      submenu.classList.toggle('show');
+    }
+  });
+});
+</script>
